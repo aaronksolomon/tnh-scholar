@@ -5,11 +5,13 @@ owner: "aaronksolomon"
 author: "Codex"
 status: proposed
 created: "2026-09-30"
-updated: "2026-10-25"
+updated: "2026-12-06"
 ---
 # Proposed Pilot Study: Concept-Based Search and Retrieval for TNH Scholar
 
 This proposal defines the first controlled retrieval study and the materials and researcher input it needs. The [Knowledge Base Design Document](/research/kb-design-document.md) describes the supporting provenance, passage preparation, conceptual model, and evidence-led extensions. Automated extraction, multilingual retrieval, and generated answers are subsequent experiments.
+
+Participating researchers can begin by submitting three questions before reviewing the reading list. The December 6 brief uses the expanded first-run target of 20 English selections. [Download the one-page researcher brief (PDF)](https://github.com/aaronksolomon/tnh-scholar/blob/main/docs/research/assets/kb-researcher-brief.pdf).
 
 **Research context:** Sarang Kulkarni’s Bayer/Thoughtworks case study, [*Building Reliable Agentic AI Systems*](https://martinfowler.com/articles/reliable-llm-bayer.html), published on Martin Fowler’s website, describes a progression from search to evidence-based assistance. It informs this pilot’s emphasis on source traceability and evaluation before extending the system to generated answers.
 
